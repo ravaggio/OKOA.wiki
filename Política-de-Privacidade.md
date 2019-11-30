@@ -10,109 +10,98 @@ Nós utilizamos os seus dados para prover e melhorar o Serviço. Ao usar o Servi
 
 ## Definições
 
-    **Serviço**
+    Serviço
     Serviço é o aplicativo móvel OKOA operado por OKOA CT
 
-    **Dados Pessoais**
+    Dados Pessoais
     Dados Pessoais significa dados sobre um individuo vivo que pode ser identificado através desses dados (ou por informações que nós possuímos ou provavelmente venhamos possuir).
 
-    **Dados de Uso**
+    Dados de Uso
     Dados de Uso são dados coletados automaticamente tanto gerados pelo uso do Servico quanto pela infraestrutura do Serviço (por exemplo, a duração de visita de uma página).
 
-    **Cookies**
+    Cookies
     Cookies são pequenos arquivos guardados no seu aparelho móvel.
 
 ## **Coleta de Informação e Uso**
 
-We collect several different types of information for various purposes to provide and improve our Service to you.
-Types of Data Collected
-Personal Data
+Nós coletamos vários dados para melhorar e providenciar o Serviço à você.
+### Tipos de Dados coletados
+**Dados Pessoais**
 
-While using our Service, we may ask you to provide us with certain personally identifiable information that can be used to contact or identify you ("Personal Data"). Personally identifiable information may include, but is not limited to:
+Enquanto usar o nosso Serviço, nós podemos pedir para que nos providencie certas informações pessoais que podem ser utilizadas para te identificar ou contatar ("Dados Pessoais"). Dados pessoais podem incluir, mas não são limitados a:
 
-    Email address
-    First name and last name
-    Phone number
-    Address, State, Province, ZIP/Postal code, City
-    Cookies and Usage Data
+    Nome completo
+    Endereço de e-mail
+    Número de telefone
+    Endereço
+    Data de Nascimento
+    Cookies e Dados de Uso
 
-Usage Data
+**Dados de Uso**
 
-When you access the Service by or through a mobile device, we may collect certain information automatically, including, but not limited to, the type of mobile device you use, your mobile device unique ID, the IP address of your mobile device, your mobile operating system, the type of mobile Internet browser you use, unique device identifiers and other diagnostic data ("Usage Data").
-Tracking & Cookies Data
+Quando você acessa o nosso Serviço através de um aparelho móvel, nós podemos coletar certas informações automaticamente, incluindo, mas não limitado ao, tipo de aparalho sendo utilizado, ID único do seu aparelho, IP do seu aparelho móvel, o sistema operacional do seu aparelho e outros dados de diagnósticos. ("Dados de Uso").
 
-We use cookies and similar tracking technologies to track the activity on our Service and we hold certain information.
+**Dados de Rastreamento e Cookies**
 
-Cookies are files with a small amount of data which may include an anonymous unique identifier. Cookies are sent to your browser from a website and stored on your device. Other tracking technologies are also used such as beacons, tags and scripts to collect and track information and to improve and analyse our Service.
+Nós usamos Cookies e técnologias semelhantes para rastrear a atividade no nosso Serviço e mantemos certas informações.
 
-You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent. However, if you do not accept cookies, you may not be able to use some portions of our Service.
+Cookies são arquivos com uma pequena quantidade de dados que podem conter um ID único anônimo. Cookies são enviados de servidores para sites e são armazeandos no seu aparelho. Outras tecnologias são utilizadas para coletar e rastrear informações para emlhorar e analizar nosso Serviço.
 
-Examples of Cookies we use:
+**Uso dos Dados**
 
-    Session Cookies. We use Session Cookies to operate our Service.
-    Preference Cookies. We use Preference Cookies to remember your preferences and various settings.
-    Security Cookies. We use Security Cookies for security purposes.
+OKOA utiliza seus dados para vários propósitos:
 
-Use of Data
+    Para providenciar e manter o Serviço
+    Para notificá-lo de mudanças no Serviço
+    Para permitir que você participe de recursos interativos do nosso Serviço quando você optar por fazê-lo
+    Para analizar e melhorar o uso do Serviço
+    Para monitorar o uso do Serviço
+    Para detectar, evitar e tratar de problemas técnicos
 
-OKOA uses the collected data for various purposes:
+### Tranferencia de Dados
 
-    To provide and maintain the Service
-    To notify you about changes to our Service
-    To allow you to participate in interactive features of our Service when you choose to do so
-    To provide customer care and support
-    To provide analysis or valuable information so that we can improve the Service
-    To monitor the usage of the Service
-    To detect, prevent and address technical issues
+Suas informações, incluindo dados pessoais, podem ser transferidas para - e mantidas em - computadores localizados fora de seu estado, província, país ou outra jurisdição governamental, onde as leis de proteção de dados podem diferir das leis de sua jurisdição.
 
-Transfer Of Data
+Se você estiver fora do Brasil e optar por nos fornecer informações, tenha em mente que transferimos os dados, incluindo Dados Pessoais, para o Brasil e os processamos lá.
 
-Your information, including Personal Data, may be transferred to - and maintained on - computers located outside of your state, province, country or other governmental jurisdiction where the data protection laws may differ than those from your jurisdiction.
+Seu consentimento com esta Política de Privacidade, seguido pelo envio dessas informações, representa sua concordância com essa transferência.
 
-If you are located outside Brazil and choose to provide information to us, please note that we transfer the data, including Personal Data, to Brazil and process it there.
+A OKOA tomará todas as medidas razoavelmente necessárias para garantir que seus dados sejam tratados com segurança e de acordo com esta Política de Privacidade e que nenhuma transferência de seus Dados Pessoais ocorra para uma organização ou país, a menos que haja controles adequados, incluindo a segurança de seus dados. dados e outras informações pessoais.
 
-Your consent to this Privacy Policy followed by your submission of such information represents your agreement to that transfer.
+## Divulgação de Dados
+**Requerimentos Legais**
 
-OKOA will take all steps reasonably necessary to ensure that your data is treated securely and in accordance with this Privacy Policy and no transfer of your Personal Data will take place to an organization or a country unless there are adequate controls in place including the security of your data and other personal information.
-Disclosure Of Data
-Legal Requirements
+A OKOA pode divulgar seus Dados Pessoais na boa fé que tais ações são necessárias para:
 
-OKOA may disclose your Personal Data in the good faith belief that such action is necessary to:
+    Cumprir uma obrigação legal
+    Proteger e defender os direitos ou propriedade da OKOA
+    Impedir ou investigar possíveis irregularidades relacionadas ao Serviço
+    Proteger a segurança pessoal dos usuários do Serviço ou do público
+    Proteger contra responsabilidade legal
 
-    To comply with a legal obligation
-    To protect and defend the rights or property of OKOA
-    To prevent or investigate possible wrongdoing in connection with the Service
-    To protect the personal safety of users of the Service or the public
-    To protect against legal liability
+**Segurança dos Dados**
 
-As an European citizen, under GDPR, you have certain individual rights. You can learn more about these guides in the GDPR Guide.
-Security of Data
+A segurança dos seus dados é importante para nós, mas lembre-se de que nenhum método de transmissão pela Internet ou método de armazenamento eletrônico é 100% seguro. Embora nos esforcemos para usar meios comercialmente aceitáveis ​​para proteger seus Dados Pessoais, não podemos garantir sua segurança absoluta.
 
-The security of your data is important to us but remember that no method of transmission over the Internet or method of electronic storage is 100% secure. While we strive to use commercially acceptable means to protect your Personal Data, we cannot guarantee its absolute security.
-Service Providers
+**Provedores de Serviço**
 
-We may employ third party companies and individuals to facilitate our Service ("Service Providers"), to provide the Service on our behalf, to perform Service-related services or to assist us in analyzing how our Service is used.
+Podemos empregar empresas e indivíduos de terceiros para facilitar nosso Serviço ("Provedores de Serviço"), fornecer o Serviço em nosso nome, executar serviços relacionados ao Serviço ou para nos ajudar a analisar como nosso Serviço é usado.
 
-These third parties have access to your Personal Data only to perform these tasks on our behalf and are obligated not to disclose or use it for any other purpose.
-Links to Other Sites
+Esses terceiros têm acesso aos seus Dados Pessoais apenas para executar essas tarefas em nosso nome e são obrigados a não divulgá-los ou usá-los para qualquer outra finalidade.
 
-Our Service may contain links to other sites that are not operated by us. If you click a third party link, you will be directed to that third party's site. We strongly advise you to review the Privacy Policy of every site you visit.
+**Privacidade de Crianças**
 
-We have no control over and assume no responsibility for the content, privacy policies or practices of any third party sites or services.
-Children's Privacy
+Nosso serviço não atende a menores de 18 anos ("Crianças").
 
-Our Service does not address anyone under the age of 18 ("Children").
+Não coletamos intencionalmente informações de identificação pessoal de menores de 18 anos. Se você é pai ou responsável e sabe que seu filho nos forneceu dados pessoais, entre em contato conosco. Se tomarmos conhecimento de que coletamos Dados Pessoais de crianças sem verificação do consentimento dos pais, tomamos medidas para remover essas informações de nossos servidores.
+## Alterações Nessa Política de Privacidade
 
-We do not knowingly collect personally identifiable information from anyone under the age of 18. If you are a parent or guardian and you are aware that your Child has provided us with Personal Data, please contact us. If we become aware that we have collected Personal Data from children without verification of parental consent, we take steps to remove that information from our servers.
-Changes to This Privacy Policy
+Podemos atualizar nossa Política de Privacidade periodicamente. Notificaremos você sobre quaisquer alterações, publicando a nova Política de Privacidade nesta página.
 
-We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
+Informaremos você por e-mail e / ou um aviso em destaque em nosso Serviço, antes que a alteração entre em vigor e atualize a "data efetiva" na parte superior desta Política de Privacidade.
 
-We will let you know via email and/or a prominent notice on our Service, prior to the change becoming effective and update the "effective date" at the top of this Privacy Policy.
+É aconselhável que você revise esta Política de Privacidade periodicamente para quaisquer alterações. As alterações a esta Política de Privacidade são efetivas quando publicadas nesta página.
 
-You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.
-Contact Us
-
-If you have any questions about this Privacy Policy, please contact us:
-
-    By email: okoa.ct@gmail.com
+## Entre em Contato
+Se você tiver alguma dúvida sobre esta Política de Privacidade, entre em contato conosco:
+    por email: okoa.ct@gmail.com
