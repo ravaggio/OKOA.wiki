@@ -66,12 +66,12 @@ Se você estiver fora do Brasil e optar por nos fornecer informações, tenha em
 
 Seu consentimento com esta Política de Privacidade, seguido pelo envio dessas informações, representa sua concordância com essa transferência.
 
-A OKOA tomará todas as medidas razoavelmente necessárias para garantir que seus dados sejam tratados com segurança e de acordo com esta Política de Privacidade e que nenhuma transferência de seus Dados Pessoais ocorra para uma organização ou país, a menos que haja controles adequados, incluindo a segurança de seus dados. dados e outras informações pessoais.
+O OKOA tomará todas as medidas razoavelmente necessárias para garantir que seus dados sejam tratados com segurança e de acordo com esta Política de Privacidade e que nenhuma transferência de seus Dados Pessoais ocorra para uma organização ou país, a menos que haja controles adequados, incluindo a segurança de seus dados. dados e outras informações pessoais.
 
 ## Divulgação de Dados
 **Requerimentos Legais**
 
-A OKOA pode divulgar seus Dados Pessoais na boa fé que tais ações são necessárias para:
+O OKOA pode divulgar seus Dados Pessoais na boa fé que tais ações são necessárias para:
 
     Cumprir uma obrigação legal
     Proteger e defender os direitos ou propriedade da OKOA
